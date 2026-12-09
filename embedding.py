@@ -10,3 +10,5 @@ documents = [
     "FAISS performs vector similarity search."
 ]
 embeddings = model.encode(documents)
+print("Shape:", embeddings.shape)
+print(embeddings)
