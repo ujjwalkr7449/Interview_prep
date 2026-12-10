@@ -7,3 +7,6 @@ class Product(BaseModel):
     name: str
     price: float
     category: str
+@app.get("/")
+def home():
+    return {"message": "Product API Running"}
