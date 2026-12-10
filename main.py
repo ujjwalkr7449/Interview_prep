@@ -10,3 +10,14 @@ class Product(BaseModel):
 @app.get("/")
 def home():
     return {"message": "Product API Running"}
+@app.post("/products/{product_id}")
+def create_product(product_id: int, product: Product):
+    if product_id in products:
+        raise HTTPException(400, "Product already exists")
+
+    products[product_id] = product.model_dump()
+
+    return {
+        "message": "Product created",
+        "product": products[product_id]
+    }
