@@ -15,3 +15,7 @@ vectors = np.array(
     dtype="float32"
 )
 faiss.normalize_L2(vectors)
+
+dimension = vectors.shape[1]
+
+index = faiss.IndexFlatIP(dimension)
