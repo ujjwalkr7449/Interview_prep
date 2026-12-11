@@ -14,3 +14,4 @@ vectors = np.array(
     vectors,
     dtype="float32"
 )
+faiss.normalize_L2(vectors)
