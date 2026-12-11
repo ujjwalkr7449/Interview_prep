@@ -10,3 +10,7 @@ documents = [
     "FAISS searches vector embeddings."
 ]
 vectors = model.encode(documents)
+vectors = np.array(
+    vectors,
+    dtype="float32"
+)
