@@ -9,3 +9,4 @@ documents = [
     "RAG combines retrieval and generation.",
     "FAISS searches vector embeddings."
 ]
+vectors = model.encode(documents)
