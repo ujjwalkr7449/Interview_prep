@@ -21,3 +21,4 @@ dimension = vectors.shape[1]
 index = faiss.IndexFlatIP(dimension)
 
 index.add(vectors)
+query = "How can I build REST APIs?"
