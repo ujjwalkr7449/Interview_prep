@@ -22,3 +22,4 @@ index = faiss.IndexFlatIP(dimension)
 
 index.add(vectors)
 query = "How can I build REST APIs?"
+query_vector = model.encode([query])
