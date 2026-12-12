@@ -19,3 +19,5 @@ faiss.normalize_L2(vectors)
 dimension = vectors.shape[1]
 
 index = faiss.IndexFlatIP(dimension)
+
+index.add(vectors)
