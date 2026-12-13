@@ -21,3 +21,6 @@ def create_product(product_id: int, product: Product):
         "message": "Product created",
         "product": products[product_id]
     }
+@app.get("/products")
+def get_products():
+    return products
