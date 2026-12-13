@@ -24,3 +24,10 @@ def create_product(product_id: int, product: Product):
 @app.get("/products")
 def get_products():
     return products
+
+@app.get("/products/{product_id}")
+def get_product(product_id: int):
+    if product_id not in products:
+        raise HTTPException(404, "Product not found")
+
+    return products[product_id]
