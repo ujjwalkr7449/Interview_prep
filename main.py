@@ -36,3 +36,5 @@ def get_product(product_id: int):
 def delete_product(product_id: int):
     if product_id not in products:
         raise HTTPException(404, "Product not found")
+    del products[product_id]
+    return {"message": "Product deleted"}
