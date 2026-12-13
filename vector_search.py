@@ -27,3 +27,6 @@ query_vector = np.array(query_vector, dtype="float32")
 faiss.normalize_L2(query_vector)
 
 scores, indices = index.search(query_vector, k=2)
+for i, score in zip(indices[0], scores[0]):
+    print("Document:", documents[i])
+    print("Similarity:", score)
