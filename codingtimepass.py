@@ -8,7 +8,7 @@ b=temp
 print(a, b)"""
 
 
-#armstrong 
+"""#armstrong 
 a=int(input("ENTER A NUMBER "))
 len1=len(str(a))
 cube=0
@@ -16,4 +16,18 @@ while a>0:
     rem=a%10
     cube=rem**len1+cube 
     a=a//10
-print(cube)
+print(cube)"""
+
+#palirome
+a=int(input("ENTER A NUMBER "))
+rev=0
+ans=a
+while a>0:
+    rem=a%10
+    rev=rem+rev*10
+    a=a//10
+if rev==ans:
+    print("palirome")
+else:  
+    print("not a palirome")
+
