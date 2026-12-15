@@ -3,6 +3,7 @@ from pydantic import BaseModel
 app = FastAPI()
 products = {}
 
+
 class Product(BaseModel):
     name: str
     price: float
